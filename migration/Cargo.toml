@@ -1,0 +1,26 @@
+[package]
+name = "migration"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "migration"
+path = "src/lib.rs"
+
+[[bin]]
+name = "migration"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+sea-orm-migration = "1.1"
+dotenv = "0.15"
+
+[dependencies.sea-orm]
+version = "1.1"
+features = [
+    "sqlx-postgres",
+    "runtime-tokio-rustls",
+    "macros",
+]

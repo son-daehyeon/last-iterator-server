@@ -1,0 +1,40 @@
+# 빌드 산출물
+target/
+
+# Rust 캐시
+**/.cargo/
+
+# IDE 설정
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# 문서
+README.md
+docs/
+
+# Docker 관련
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# 테스트 및 벤치마크
+tests/
+benches/
+
+# 기타
+.DS_Store
+Thumbs.db
+*.log
