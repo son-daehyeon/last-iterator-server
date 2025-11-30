@@ -9,6 +9,7 @@ RUN useradd -m -u 1001 builder && \
         pkg-config \
         libssl-dev \
         libpq-dev \
+        curl \
         && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
